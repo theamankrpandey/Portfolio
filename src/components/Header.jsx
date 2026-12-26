@@ -3,7 +3,9 @@ import { useEffect, useState } from "react";
 function Header() {
   const [isSticky, setIsSticky] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(
+    () => localStorage.getItem("portfolio-theme") === "night"
+  );
 
   useEffect(() => {
     const handleScroll = () => setIsSticky(window.scrollY > 20);
@@ -13,13 +15,14 @@ function Header() {
 
   useEffect(() => {
     document.body.classList.toggle("portfolio-night", isDark);
+    localStorage.setItem("portfolio-theme", isDark ? "night" : "day");
   }, [isDark]);
 
   return (
     <header className={`site-header ${isSticky ? "sticky" : ""}`}>
       <nav className="navbar container" aria-label="Main navigation">
         <a className="brand" href="#hero" aria-label="Aman Pandey home">
-          Aman <span>Pandey</span>
+          AMAN<span>.</span>
         </a>
 
         <div className="nav-actions">
@@ -29,7 +32,7 @@ function Header() {
             aria-label="Toggle day and night mode"
             onClick={() => setIsDark((prev) => !prev)}
           >
-            {isDark ? "☀" : "☾"}
+            <span aria-hidden="true">{isDark ? "☀" : "☾"}</span>
           </button>
 
           <button

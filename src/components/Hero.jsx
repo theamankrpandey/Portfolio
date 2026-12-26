@@ -1,55 +1,51 @@
-import amanImage from "../assets/image/aman.jpeg";
+import amanImage from "../assets/image/aman.png";
 
 function Hero() {
   return (
     <section id="hero" className="hero-section">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <span className="eyebrow">Full-Stack Developer</span>
-          <div className="hero-meta">
-            <span className="availability-pill">
-              <span className="availability-dot" aria-hidden="true" />
-              Available for freelance work
-            </span>
+          <div className="hero-kicker">
+            <span className="availability-dot" aria-hidden="true" />
+            Available for freelance work
           </div>
+
           <h1>
-            I build thoughtful digital experiences that feel polished,
-            performant, and human.
+            I turn ideas into
+            <span> digital products.</span>
           </h1>
           <p>
-            I&apos;m Aman Kumar Pandey, a Computer Science engineer focused on
-            building scalable web products with Python, Django, React, and modern
-            frontend workflows.
+            Full-stack developer from Bihar, crafting thoughtful web experiences
+            with clean code, sharp interfaces, and reliable backend systems.
           </p>
 
           <div className="hero-actions">
             <a href="#contact" className="primary-btn">
-              Hire Me
+              Start a project <span aria-hidden="true">↗</span>
             </a>
-            <a href="#toolkit" className="secondary-btn">
-              View Toolkit
+            <a href="#projects" className="text-link">
+              Explore my work <span aria-hidden="true">↓</span>
             </a>
           </div>
 
-          <div className="mini-stats">
-            <div>
-              <strong>Web Apps</strong>
-              <span>Design + development</span>
-            </div>
-            <div>
-              <strong>APIs</strong>
-              <span>Clean backend logic</span>
-            </div>
-            <div>
-              <strong>UX</strong>
-              <span>Conversion-focused</span>
-            </div>
+          <div className="hero-social">
+            <span>Find me online</span>
+            <a href="mailto:ap5766708@gmail.com" aria-label="Email Aman">Email</a>
+            <a href="https://github.com/theamankrpandey" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </div>
 
         <div className="hero-visual">
           <div className="profile-card">
+            <div className="profile-number">01</div>
             <img src={amanImage} alt="Aman Kumar Pandey" />
+            <div className="profile-caption">
+              <div>
+                <strong>Aman Kumar Pandey</strong>
+                <span>Full-Stack Developer</span>
+              </div>
+              <div className="profile-mark" aria-hidden="true">A</div>
+            </div>
           </div>
         </div>
       </div>

@@ -29,9 +29,12 @@ function Process() {
   return (
     <section id="process" className="about-section">
       <div className="container">
-        <div className="section-heading">
-          <span className="section-label">How I work</span>
-          <h2>Simple process. Real results.</h2>
+        <div className="section-heading split-heading">
+          <div>
+            <span className="section-index">04</span>
+            <span className="section-label">How I work</span>
+          </div>
+          <h2>From first thought<br />to final launch.</h2>
         </div>
 
         <div className="process-grid">
@@ -40,6 +43,7 @@ function Process() {
               <span className="process-step">{step.number}</span>
               <h3>{step.title}</h3>
               <p>{step.description}</p>
+              <span className="process-arrow" aria-hidden="true">↗</span>
             </div>
           ))}
         </div>

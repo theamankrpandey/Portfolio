@@ -7,6 +7,7 @@ function Footer() {
         <p>
           © {currentYear} <span>Aman Kumar Pandey</span>
         </p>
+        <a href="#hero">Back to top ↑</a>
       </div>
     </footer>
   );

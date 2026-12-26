@@ -30,8 +30,9 @@ function Contact() {
     <section id="contact" className="contact-section">
       <div className="container contact-grid">
         <div className="contact-copy">
+          <span className="section-index">05</span>
           <span className="section-label">Contact</span>
-          <h2>Let&apos;s build something meaningful together.</h2>
+          <h2>Have a project?<br />Let&apos;s talk.</h2>
           <p>
             Whether you need a product landing page, a full-stack app, or a design
             partner for your next digital launch, I&apos;d love to hear about it.
@@ -45,40 +46,52 @@ function Contact() {
 
         <form className="contact-form" onSubmit={handleSubmit}>
           <div className="input-row">
-            <input
-              name="name"
-              type="text"
-              value={form.name}
-              onChange={handleChange}
-              placeholder="Your Name"
-              required
-            />
-            <input
-              name="email"
-              type="email"
-              value={form.email}
-              onChange={handleChange}
-              placeholder="Your Email"
-              required
-            />
+            <label>
+              <span>Name</span>
+              <input
+                name="name"
+                type="text"
+                value={form.name}
+                onChange={handleChange}
+                placeholder="Your name"
+                required
+              />
+            </label>
+            <label>
+              <span>Email</span>
+              <input
+                name="email"
+                type="email"
+                value={form.email}
+                onChange={handleChange}
+                placeholder="you@email.com"
+                required
+              />
+            </label>
           </div>
 
-          <input
-            name="subject"
-            type="text"
-            value={form.subject}
-            onChange={handleChange}
-            placeholder="Subject"
-          />
+          <label>
+            <span>Subject</span>
+            <input
+              name="subject"
+              type="text"
+              value={form.subject}
+              onChange={handleChange}
+              placeholder="What's this about?"
+            />
+          </label>
 
-          <textarea
-            name="comments"
-            value={form.comments}
-            onChange={handleChange}
-            rows="5"
-            placeholder="Tell me about your project..."
-            required
-          ></textarea>
+          <label>
+            <span>Project details</span>
+            <textarea
+              name="comments"
+              value={form.comments}
+              onChange={handleChange}
+              rows="5"
+              placeholder="Tell me about your idea, goals and timeline..."
+              required
+            ></textarea>
+          </label>
 
           <button type="submit" className="primary-btn submit-btn">
             Send Message
